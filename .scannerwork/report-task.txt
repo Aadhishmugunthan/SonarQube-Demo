@@ -1,0 +1,6 @@
+projectKey=sonarqube-springboot-demo
+serverUrl=http://localhost:9000
+serverVersion=25.12.0.117093
+dashboardUrl=http://localhost:9000/dashboard?id=sonarqube-springboot-demo
+ceTaskId=651401b1-13fd-4701-8551-245c1e47e25c
+ceTaskUrl=http://localhost:9000/api/ce/task?id=651401b1-13fd-4701-8551-245c1e47e25c
